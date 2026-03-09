@@ -107,4 +107,15 @@ This project demonstrates strong SQL fundamentals and advanced analytical skills
 
 ---
 
-## 📁 Project Structure
+
+---
+
+## 🎥 Project Demo Video
+(https://www.loom.com/share/9742ef192a394a2792817634ffbf11fd)
+
+---
+
+## ✅ Project Outcome
+This project demonstrates how SQL can be used to analyze real-world business data and generate actionable insights using relational databases and advanced analytical queries.
+
+---
